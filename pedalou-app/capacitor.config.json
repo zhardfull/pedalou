@@ -1,7 +1,0 @@
-{
-  "appId": "br.com.pedalou.app",
-  "appName": "Pedalou",
-  "webDir": "www",
-  "backgroundColor": "#0e1117",
-  "android": { "allowMixedContent": false }
-}
