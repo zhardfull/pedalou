@@ -29,7 +29,10 @@ jobs:
 
       - name: Criar projeto Android
         run: npx cap add android
-
+        
+      - name: Gerar icones do app
+        run: npx --yes @capacitor/assets generate --android --iconBackgroundColor '#000000'
+        
       - name: Permissoes de localizacao
         run: |
           sed -i 's#</manifest>#    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />\n    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />\n</manifest>#' android/app/src/main/AndroidManifest.xml
